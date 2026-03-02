@@ -1,0 +1,322 @@
+/** @format */
+@media (min-width: 991px) {
+  .header-wrap .links {
+    display: block;
+  }
+  .header-content .links li:hover .dropdown {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .dropdown-icon {
+    display: none;
+  }
+}
+@media (max-width: 1250px) {
+  .gallery-section-wrap .gallery-section {
+    gap: 20px;
+    row-gap: 40px;
+  }
+  .gallery-section .overlay p {
+    font-size: 16px;
+  }
+  .our-story .right .content {
+    padding-right: 0;
+    margin-right: 0;
+  }
+}
+@media (max-width: 1024px) {
+  .upcoming-project-wrap {
+    padding: 70px 0;
+  }
+  .upcoming-project-wrap .left,
+  .upcoming-project-wrap .right {
+    width: 50%;
+  }
+  .our-story-wrap {
+    padding: 80px 0 250px;
+  }
+}
+@media (max-width: 991px) {
+  .upcoming-project-wrap .left,
+  .upcoming-project-wrap .right {
+    width: 100%;
+  }
+  .upcoming-project-wrap .upcoming-project {
+    flex-direction: column-reverse;
+  }
+  .gallery-section .overlay p {
+    font-size: 14px;
+  }
+  .feature-area {
+    max-width: 100%;
+  }
+  .map-wrap {
+    padding: 16px 0 40px;
+  }
+  .feature-project-wrap {
+    padding: 50px 0 32px;
+  }
+  .feature-project {
+    max-width: 100%;
+  }
+  .gallery-section-wrap .gallery-section {
+    gap: 15px;
+    row-gap: 30px;
+  }
+  .our-story-wrap {
+    padding: 70px 0 150px;
+  }
+  .gallery-section-wrap {
+    margin-top: -110px;
+  }
+  .our-story .right .content {
+    max-width: 100%;
+    padding: 0;
+  }
+  .our-story .right,
+  .our-story .left {
+    width: 100%;
+  }
+  .upcoming-project-wrap {
+    padding: 60px 0;
+  }
+  .header-content .links ul .dropdown li a {
+    padding-left: 0;
+    padding-right: 0;
+    text-align: left;
+  }
+  .header-content .links li a::after {
+    margin-left: 0;
+  }
+  .header-wrap .header-content {
+    padding: 32px 0;
+  }
+  .header-content .links ul li .dropdown {
+    position: relative;
+    top: 0;
+    transition: none;
+    display: none;
+  }
+  .header-content .links ul li.active .dropdown {
+    opacity: 1;
+    visibility: visible;
+    height: auto;
+  }
+  .header-content .links li.active .dropdown-icon {
+    transform: rotate(180deg);
+  }
+  .header-wrap .links {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 100%;
+    max-width: 40%;
+    background-color: var(--secondary-color);
+    height: 100dvh;
+    padding: 30px 20px;
+    overflow-y: auto;
+    z-index: 11;
+    display: none;
+  }
+  .header-wrap .links.show {
+    display: block;
+  }
+  .header-content .links ul {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  h2,
+  .h2,
+  .privacy-policy h1 {
+    font-size: 44px;
+  }
+  h3,
+  .h3,
+  .privacy-policy h2 {
+    font-size: 24px;
+  }
+  p + p {
+    margin-top: 10px;
+  }
+
+  .header-wrap.solid {
+    height: 100px;
+  }
+  .contact-wrap {
+    padding: 18px 0 70px;
+  }
+  .footer-wrap {
+    padding: 34px 0;
+  }
+  .hero-banner > img {
+    max-height: 550px;
+    min-height: 550px;
+  }
+  .header-content .links li {
+    width: 100%;
+  }
+  .header-content .links li a {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .contact-wrap .contact {
+    padding: 40px 15px;
+  }
+  .bukon-content-wrap {
+    padding: 40px 0 50px;
+  }
+  .bukon-content {
+    max-width: 100%;
+    gap: 20px;
+  }
+  .upcoming-project-wrap .project-area {
+    padding-top: 25px;
+  }
+  .upcoming-project-wrap .upcoming-project .detail {
+    padding: 22px 0;
+  }
+  .our-story .right .content span {
+    padding: 20px 0;
+  }
+  .privacy-policy h1 {
+    padding-bottom: 20px;
+  }
+  .privacy-policy {
+    padding: 125px 0;
+  }
+}
+@media (max-width: 767px) {
+  .privacy-policy p,
+  .privacy-policy p + p {
+    padding: 0 0 12px 0;
+  }
+  .privacy-policy {
+    padding: 100px 0;
+  }
+  .privacy-policy h1 {
+    padding-bottom: 16px;
+  }
+  .gallery-section .gallery-link a:after {
+    width: 30px;
+  }
+  .our-story-wrap {
+    padding: 50px 0 130px;
+  }
+  .gallery-section .gallery-link a {
+    padding-bottom: 20px;
+  }
+  .gallery-section-wrap .gallery-section {
+    flex-direction: column;
+  }
+  .gallery-section .item {
+    width: 100% !important;
+  }
+  .our-story .right .content span {
+    padding: 16px 0;
+  }
+  .bukon-content-wrap {
+    padding: 30px 0 40px;
+  }
+  .bukon-content {
+    gap: 15px;
+  }
+  .contact-wrap .contact {
+    padding: 28px 10px;
+  }
+  .contact-wrap {
+    padding: 12px 0 50px;
+  }
+  .header-content .logo a img,
+  .footer-content .logo img {
+    width: 275px;
+    height: auto;
+  }
+  .header-wrap .links {
+    max-width: 100%;
+  }
+  .hero-banner > img {
+    max-height: 400px;
+    min-height: 400px;
+  }
+    .hero-banner.hero-banner-inner > img {
+    max-height: 100%;
+    min-height: 100%;
+    object-fit: contain;
+  }
+
+  h2,
+  .h2,
+  .privacy-policy h1 {
+    font-size: 32px;
+  }
+
+  p,
+  .p {
+    font-size: 14px;
+  }
+  footer .footer-content {
+    gap: 20px;
+  }
+  .footer-wrap {
+    padding: 28px 0;
+  }
+  .contact-area a,
+  footer .content,
+  .content a,
+  .upcoming-project .subtitle,
+  .upcoming-project .comming {
+    font-size: 14px;
+  }
+  .upcoming-project-wrap {
+    padding: 40px 0;
+  }
+  .upcoming-project-wrap .project-area {
+    padding-top: 20px;
+  }
+  .upcoming-project-wrap .upcoming-project .detail {
+    padding: 18px 0;
+  }
+  h4,
+  .h4,
+  .privacy-policy h4 {
+    font-size: 20px;
+  }
+  .project-location .location,
+  .feature-project-wrap .feature-project .section-content ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  .project-location .location a:after,
+  .feature-project-wrap .feature-project .section-content ul li::before {
+    display: none;
+  }
+  .feature-project-wrap {
+    padding: 32px 0;
+  }
+}
+
+@media (max-width: 475px) {
+  .client-wrap {
+    flex-direction: column;
+  }
+  .btn.btn-border {
+    min-width: 100%;
+  }
+  .client-wrap .left img {
+    height: 300px;
+    object-fit: contain;
+  }
+  .client-wrap .left,
+  .client-wrap .right {
+    width: 100%;
+    max-width: 100%;
+  }
+  .client-wrap .right .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
